@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "memory-iq-game",
+    "name": "Memory Game & IQ Tester",
     "slug": "memory-iq-game",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/gameicon2.png",
     "scheme": "myapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -13,21 +13,22 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "foregroundImage": "./assets/images/gameicon2.png",
         "backgroundColor": "#ffffff"
-      }
+      },
+      "package": "com.barnacle000.memoryiqgame"
     },
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/gameicon2.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/gameicon.png",
+          "image": "./assets/images/gameicon2.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
@@ -36,6 +37,14 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "c937e322-eb8f-4e60-8c70-1a2dac6502a9"
+      }
     }
   }
 }
